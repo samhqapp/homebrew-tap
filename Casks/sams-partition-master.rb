@@ -18,10 +18,16 @@ cask "sams-partition-master" do
 
   app "Sam's Partition Master.app"
 
+  uninstall launchctl: "com.surajmandal.samspartitionmaster.helper",
+            quit:      "com.surajmandal.samspartitionmaster"
+
   zap trash: [
+    "/Library/Application Support/Sams Partition Master",
+    "/Library/Logs/Sams Partition Master",
     "~/Library/Application Support/Sams Partition Master",
     "~/Library/Caches/com.surajmandal.samspartitionmaster",
     "~/Library/HTTPStorages/com.surajmandal.samspartitionmaster",
+    "~/Library/Logs/Sams Partition Master",
     "~/Library/Preferences/com.surajmandal.samspartitionmaster.plist",
   ]
 end
