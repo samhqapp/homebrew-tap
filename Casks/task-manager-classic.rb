@@ -1,6 +1,6 @@
 cask "task-manager-classic" do
-  version "0.1.4"
-  sha256 "7b6ac629b3a54589d2f407d3d4a3ca49421c73d81820d9a2652f4ffa66f21c20"
+  version "0.1.5"
+  sha256 "51bcf22396f5a1e741bf50f5bbf4bdd9807ed17e6c20ed1ae2f9b0a18f010705"
 
   url "https://github.com/samhqapp/releases/releases/download/taskmanagerclassic-v#{version}/TaskManagerClassic-#{version}.dmg",
       verified: "github.com/samhqapp/releases/"
