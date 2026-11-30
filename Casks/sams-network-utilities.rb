@@ -1,6 +1,6 @@
 cask "sams-network-utilities" do
-  version "1.2.0"
-  sha256 "10c080b13d1cc205dd67a072d4dcee7715c3ab0ffa15e0adbd40db4d1ec895a5"
+  version "1.3.0"
+  sha256 "6e4f4cee46fbe030df98204161d3a5bb592277914e3ece351b8dd64971ee61bc"
 
   url "https://github.com/samhqapp/releases/releases/download/nettoys-v#{version}/SamsNetworkUtilities-#{version}.dmg",
       verified: "github.com/samhqapp/releases/"
