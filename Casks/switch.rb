@@ -1,6 +1,6 @@
 cask "switch" do
-  version "3.12.0"
-  sha256 "8b111c98088521ca5457b99b85ed9f7cef3eaba9d65407b1097e47277f9662ac"
+  version "3.13.0"
+  sha256 "0bfe89f93e476b23e9725ed1f06bb979c27305b09107ccd6bbf7b0db5ad79b75"
 
   url "https://github.com/samhqapp/switch/releases/download/v#{version}/Switch-v#{version}-mac-arm64.dmg"
   name "Switch"
