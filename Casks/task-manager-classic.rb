@@ -6,7 +6,7 @@ cask "task-manager-classic" do
       verified: "github.com/samhqapp/releases/"
   name "Task Manager Classic"
   desc "Windows 7 style task manager"
-  homepage "https://taskmanager.samhq.app/"
+  homepage "https://taskmanagerclassic.samhq.app/"
 
   livecheck do
     url "https://api.samhq.app/appcast/taskmanagerclassic.xml"

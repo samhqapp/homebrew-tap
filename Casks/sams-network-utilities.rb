@@ -6,7 +6,7 @@ cask "sams-network-utilities" do
       verified: "github.com/samhqapp/releases/"
   name "Sam's Network Utilities"
   desc "Network scanner, diagnostics, and Wi-Fi tools for the menu bar"
-  homepage "https://samhq.app/"
+  homepage "https://networkutilities.samhq.app/"
 
   livecheck do
     url "https://api.samhq.app/appcast/nettoys.xml"
