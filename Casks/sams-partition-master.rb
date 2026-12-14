@@ -1,6 +1,6 @@
 cask "sams-partition-master" do
-  version "1.0.3"
-  sha256 "c219578587031c4959a7f3cc0b1ef03887b5469a55c6f590d170b7e28d6400c8"
+  version "1.0.4"
+  sha256 "9fae670a65a446e2185e0337e4947eee0ffc2dd8995a8cbb289e2c77db16b3e8"
 
   url "https://github.com/samhqapp/releases/releases/download/samspartitionmaster-v#{version}/SamsPartitionMaster-#{version}.dmg",
       verified: "github.com/samhqapp/releases/"
