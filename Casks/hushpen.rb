@@ -1,6 +1,6 @@
 cask "hushpen" do
-  version "2.6.1"
-  sha256 "b1f4d85289518cd1d27e4a2d7a4aa10ca9200ad6111125478d5e7c10d7bdfc64"
+  version "2.7.1"
+  sha256 "b4fe6ac72e4f8ea8526bfe4c8c2e348890a5e27d336fb69f5d2f49347fbd7ada"
 
   url "https://github.com/samhqapp/hushpen/releases/download/v#{version}/Hushpen-#{version}-macos-arm64.zip"
   name "Hushpen"
