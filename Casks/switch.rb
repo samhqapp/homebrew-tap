@@ -4,7 +4,7 @@ cask "switch" do
 
   url "https://github.com/samhqapp/switch/releases/download/v#{version}/Switch-v#{version}-mac-arm64.dmg"
   name "Switch"
-  desc "Menu bar manager for AI coding accounts, usage, and limits"
+  desc "Menu bar app for coding tool logins and usage"
   homepage "https://switch.samhq.app/"
 
   livecheck do
