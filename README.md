@@ -8,7 +8,6 @@ Homebrew casks for samhqapp Mac apps.
 | --- | --- |
 | Hushpen: local speech-to-text dictation and file transcription (Apple silicon, macOS 13 or later) | `brew install --cask samhqapp/tap/hushpen` |
 | Sam's Partition Master: partition, format, and image disks (macOS 15 or later) | `brew install --cask samhqapp/tap/sams-partition-master` |
-| ThrottleControl: cap background downloads (Apple silicon, macOS 14 or later) | `brew install --cask samhqapp/tap/throttlecontrol` |
 | Task Manager Pro (macOS 15 or later) | `brew install --cask samhqapp/tap/task-manager-pro` |
 | Task Manager Classic (macOS 15 or later) | `brew install --cask samhqapp/tap/task-manager-classic` |
 | Switch | `brew install --cask samhqapp/tap/switch` |
