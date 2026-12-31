@@ -1,10 +1,10 @@
 cask "macpowertoys" do
-  version "2.2.0"
-  sha256 "15a16803ab130b1af52ef69f2623511ccb94f438c72301845249dca47d4a1987"
+  version "3.0.0"
+  sha256 "312072834aa4b8769aa7f5d6a52c96f248be04b578afdd38a318c18046f422b9"
 
   url "https://github.com/samhqapp/macpowertoys/releases/download/v#{version}/MacPowerToys-#{version}.dmg"
   name "MacPowerToys"
-  desc "Ruler, color picker, text extractor, fan control, and other utilities"
+  desc "Ruler, color picker, text extractor, window control, and other utilities"
   homepage "https://macpowertoys.samhq.app/"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "macpowertoys" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :sonoma
 
   app "MacPowerToys.app"
 
