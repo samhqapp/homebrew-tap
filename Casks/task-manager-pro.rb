@@ -1,6 +1,6 @@
 cask "task-manager-pro" do
-  version "0.2.2"
-  sha256 "71ca2ab6d20316466191179b49dda75b238bfebe9d67f7640ffcbdd8f78aacc6"
+  version "0.3.0"
+  sha256 "6e7f7fa0f36739b86c9e9d57da6e93a1394b710f3279c449bde0649ff3287f51"
 
   url "https://github.com/samhqapp/releases/releases/download/taskmanagerpro-v#{version}/TaskManagerPro-#{version}.dmg",
       verified: "github.com/samhqapp/releases/"
